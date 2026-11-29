@@ -1791,6 +1791,20 @@
         "model": "https://huggingface.co/RKB109/production-ai-observability-20261128-model"
       },
       "createdAt": "2026-11-28T21:45:00.577Z"
+    },
+    {
+      "date": "2026-11-29",
+      "repository": "R-behera/support-routing-ml-20261129",
+      "url": "https://github.com/R-behera/support-routing-ml-20261129",
+      "template": "industryProject",
+      "blueprint": "support-routing-ml",
+      "architecture": "classifier",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/support-routing-ml-20261129-dataset",
+        "model": "https://huggingface.co/RKB109/support-routing-ml-20261129-model"
+      },
+      "createdAt": "2026-11-29T21:46:28.454Z"
     }
   ]
 }
