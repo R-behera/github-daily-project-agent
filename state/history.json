@@ -1805,6 +1805,20 @@
         "model": "https://huggingface.co/RKB109/support-routing-ml-20261129-model"
       },
       "createdAt": "2026-11-29T21:46:28.454Z"
+    },
+    {
+      "date": "2026-12-01",
+      "repository": "R-behera/audio-event-triage-20261201",
+      "url": "https://github.com/R-behera/audio-event-triage-20261201",
+      "template": "industryProject",
+      "blueprint": "audio-event-triage",
+      "architecture": "classifier",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/audio-event-triage-20261201-dataset",
+        "model": "https://huggingface.co/RKB109/audio-event-triage-20261201-model"
+      },
+      "createdAt": "2026-12-01T04:43:11.660Z"
     }
   ]
 }
