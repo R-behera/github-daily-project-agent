@@ -1833,6 +1833,20 @@
         "model": "https://huggingface.co/RKB109/contextual-bandit-simulator-20261202-model"
       },
       "createdAt": "2026-12-02T12:28:04.289Z"
+    },
+    {
+      "date": "2026-12-03",
+      "repository": "R-behera/clinical-rag-safety-gateway-20261203",
+      "url": "https://github.com/R-behera/clinical-rag-safety-gateway-20261203",
+      "template": "industryProject",
+      "blueprint": "clinical-rag-safety",
+      "architecture": "retrieval",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/clinical-rag-safety-gateway-20261203-dataset",
+        "model": "https://huggingface.co/RKB109/clinical-rag-safety-gateway-20261203-model"
+      },
+      "createdAt": "2026-12-03T16:35:31.119Z"
     }
   ]
 }
