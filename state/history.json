@@ -1861,6 +1861,20 @@
         "model": "https://huggingface.co/RKB109/agentic-incident-response-20261204-model"
       },
       "createdAt": "2026-12-04T22:00:53.957Z"
+    },
+    {
+      "date": "2026-12-05",
+      "repository": "R-behera/hybrid-semantic-search-20261205",
+      "url": "https://github.com/R-behera/hybrid-semantic-search-20261205",
+      "template": "industryProject",
+      "blueprint": "hybrid-semantic-search",
+      "architecture": "retrieval",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/hybrid-semantic-search-20261205-dataset",
+        "model": "https://huggingface.co/RKB109/hybrid-semantic-search-20261205-model"
+      },
+      "createdAt": "2026-12-05T21:55:36.657Z"
     }
   ]
 }
