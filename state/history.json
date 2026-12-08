@@ -1889,6 +1889,20 @@
         "model": "https://huggingface.co/RKB109/knowledge-graph-risk-engine-20261206-model"
       },
       "createdAt": "2026-12-06T21:53:36.471Z"
+    },
+    {
+      "date": "2026-12-08",
+      "repository": "R-behera/production-ai-observability-20261208",
+      "url": "https://github.com/R-behera/production-ai-observability-20261208",
+      "template": "industryProject",
+      "blueprint": "ai-observability",
+      "architecture": "classifier",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/production-ai-observability-20261208-dataset",
+        "model": "https://huggingface.co/RKB109/production-ai-observability-20261208-model"
+      },
+      "createdAt": "2026-12-08T03:33:06.643Z"
     }
   ]
 }
