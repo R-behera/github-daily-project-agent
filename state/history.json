@@ -2001,6 +2001,20 @@
         "model": "https://huggingface.co/RKB109/hybrid-semantic-search-20261215-model"
       },
       "createdAt": "2026-12-15T11:28:21.232Z"
+    },
+    {
+      "date": "2026-12-16",
+      "repository": "R-behera/knowledge-graph-risk-engine-20261216",
+      "url": "https://github.com/R-behera/knowledge-graph-risk-engine-20261216",
+      "template": "industryProject",
+      "blueprint": "knowledge-graph-risk",
+      "architecture": "graph",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/knowledge-graph-risk-engine-20261216-dataset",
+        "model": "https://huggingface.co/RKB109/knowledge-graph-risk-engine-20261216-model"
+      },
+      "createdAt": "2026-12-16T06:59:51.344Z"
     }
   ]
 }
