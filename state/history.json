@@ -2015,6 +2015,20 @@
         "model": "https://huggingface.co/RKB109/knowledge-graph-risk-engine-20261216-model"
       },
       "createdAt": "2026-12-16T06:59:51.344Z"
+    },
+    {
+      "date": "2026-12-17",
+      "repository": "R-behera/rag-evaluation-lab-20261217",
+      "url": "https://github.com/R-behera/rag-evaluation-lab-20261217",
+      "template": "industryProject",
+      "blueprint": "rag-evaluation",
+      "architecture": "classifier",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/rag-evaluation-lab-20261217-dataset",
+        "model": "https://huggingface.co/RKB109/rag-evaluation-lab-20261217-model"
+      },
+      "createdAt": "2026-12-17T19:01:25.516Z"
     }
   ]
 }
