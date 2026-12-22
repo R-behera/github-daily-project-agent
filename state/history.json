@@ -2085,6 +2085,20 @@
         "model": "https://huggingface.co/RKB109/audio-event-triage-20261221-model"
       },
       "createdAt": "2026-12-21T22:05:35.427Z"
+    },
+    {
+      "date": "2026-12-22",
+      "repository": "R-behera/contextual-bandit-simulator-20261222",
+      "url": "https://github.com/R-behera/contextual-bandit-simulator-20261222",
+      "template": "industryProject",
+      "blueprint": "contextual-bandit",
+      "architecture": "agent",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/contextual-bandit-simulator-20261222-dataset",
+        "model": "https://huggingface.co/RKB109/contextual-bandit-simulator-20261222-model"
+      },
+      "createdAt": "2026-12-22T20:27:10.602Z"
     }
   ]
 }
