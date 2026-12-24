@@ -2113,6 +2113,20 @@
         "model": "https://huggingface.co/RKB109/clinical-rag-safety-gateway-20261223-model"
       },
       "createdAt": "2026-12-23T19:59:04.776Z"
+    },
+    {
+      "date": "2026-12-24",
+      "repository": "R-behera/agentic-incident-response-20261224",
+      "url": "https://github.com/R-behera/agentic-incident-response-20261224",
+      "template": "industryProject",
+      "blueprint": "agentic-incident-response",
+      "architecture": "agent",
+      "huggingFace": {
+        "namespace": "RKB109",
+        "dataset": "https://huggingface.co/datasets/RKB109/agentic-incident-response-20261224-dataset",
+        "model": "https://huggingface.co/RKB109/agentic-incident-response-20261224-model"
+      },
+      "createdAt": "2026-12-24T20:00:01.724Z"
     }
   ]
 }
